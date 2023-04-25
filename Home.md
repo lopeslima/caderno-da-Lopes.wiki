@@ -23,3 +23,7 @@ Para sair do prompt do python digite:
 
 Identação no python(TAB) significa um bloco de código, em outras linguagens de programação use-se {} em python a indentação
 `(TAB)`
+
+## 2 - Exercicios de programação
+
+1 - Faça um programa que receba 
