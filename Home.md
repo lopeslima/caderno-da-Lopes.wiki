@@ -1,7 +1,7 @@
 # Caderno Python
 Este é um exemplo de código em Python
 
-## 1- Olá Mundo
+## 1 - Olá Mundo
 
 `print("olá mundo")`
 
