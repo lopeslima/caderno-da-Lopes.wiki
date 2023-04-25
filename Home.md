@@ -30,4 +30,4 @@ Identação no python(TAB) significa um bloco de código, em outras linguagens d
 
 1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números
 
-https://github.com/lopeslima/cadpython/blob/main/multiplicador.py
+Resposta: https://github.com/lopeslima/cadpython/blob/main/multiplicador.py
