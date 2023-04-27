@@ -56,5 +56,7 @@ R: define i = Character('nome')
 3.4 - Como exibir a fala do personagem?
 
 R: é preciso anunciar qual personagem vai falar usando comando:
-`show`  nome do personagem
+
+`show` 
+ nome do personagem
 em seguida digitar o "Character " que define o personagem e na mesma linha escrever dentro de aspas a fala
