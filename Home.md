@@ -50,8 +50,9 @@ R: acessamos o site oficial do renpy, realizamos o download, em seguida, descomp
 
 3.3 - Qual o comando para criar um novo personagem?
 
-R: define i = Character('nome')
- define s = Character('nome')
+R:` define i = Character('nome')`
+
+` define s = Character('nome')`
 
 3.4 - Como exibir a fala do personagem?
 
