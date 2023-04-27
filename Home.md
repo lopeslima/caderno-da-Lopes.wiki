@@ -35,3 +35,22 @@ Resposta: https://github.com/lopeslima/cadpython/blob/main/multiplicador.py
 2- 
 
 https://github.com/lopeslima/cadpython/blob/main/idade.py
+
+3 - Jogo RENPY
+Questões:
+
+3.1 - O que é RENPY?
+
+R:
+
+3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
+
+R:
+
+3.3 - Qual o comando para criar um novo personagem?
+
+R:
+
+3.4 - Como exibir a fala do personagem?
+
+R:
