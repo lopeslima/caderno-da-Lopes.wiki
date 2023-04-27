@@ -36,7 +36,8 @@ Resposta: https://github.com/lopeslima/cadpython/blob/main/multiplicador.py
 
 https://github.com/lopeslima/cadpython/blob/main/idade.py
 
-3 - Jogo RENPY
+## 3 - Jogo RENPY
+
 Questões:
 
 3.1 - O que é RENPY?
