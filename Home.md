@@ -69,7 +69,7 @@ R: A menu declaração permite apresentar uma escolha ao jogador:
 
 s "Sure, but what's a "visual novel?""
 
-menu:
+# menu:
 
 `"It's a videogame.":`
     `jump game`
