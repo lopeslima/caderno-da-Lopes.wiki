@@ -71,11 +71,12 @@ s "Sure, but what's a "visual novel?""
 
 `menu:`
 
-``"It's a videogame.":``
-    ```jump game```
+`"It's a videogame.":`
+    `jump game`
 
-``"It's an interactive book.":``
-    ```jump book```
+`"It's an interactive book.":`
+    `jump book`
+
 `label game:`
 
 ``m "It's a kind of videogame you can play on your computer or a console."``
