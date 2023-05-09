@@ -102,7 +102,7 @@ R: `nome=input("Qual seu nome?")` `print("Seja bem vindo",nome)`
 
 C = 5 * ((F-32) / 9).
 
-f=input("Qual a temperatura em graus Fahrenheit? ")
+`f=input("Qual a temperatura em graus Fahrenheit? ")`
 
 x=float(f)
 
