@@ -96,7 +96,7 @@ label marry:
 ## 5 - Exercícios Python
 5.1 - Faça um programa que pergunte o nome do usuário e responda o usuário com: Seja bem vindo[nome do usuário].
 
-r: `nome=input("Qual seu nome?")`
+R: `nome=input("Qual seu nome?")`
 
 `print("Seja bem vindo",nome)`
 
