@@ -113,3 +113,5 @@ C = 5 * ((F-32) / 9).
 `print(c)`
 
 5.3 - Faça um programa que peça para o usuario digitar uma letra e verifique se a letra é vogal ou consoante
+
+R: C:/Users/JULIALOPESDASILVA/AppData/Local/Microsoft/WindowsApps/python3.11.exe
